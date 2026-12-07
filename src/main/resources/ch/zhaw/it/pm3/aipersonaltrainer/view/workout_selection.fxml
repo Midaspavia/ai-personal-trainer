@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ch.zhaw.it.pm3.aipersonaltrainer.controller.WorkoutSelectionController"
+      spacing="20"
+      alignment="TOP_CENTER"
+      stylesheets="@workout_selection.css"
+      styleClass="workout-root">
+
+    <!-- Title -->
+    <Label text="Select a Workout" styleClass="workout-title"/>
+
+    <!-- White card for the list -->
+    <VBox spacing="10"
+          alignment="CENTER"
+          styleClass="workout-card">
+        <ListView fx:id="workoutList"
+                  prefHeight="250"
+                  prefWidth="260"
+                  styleClass="workout-list"/>
+    </VBox>
+
+    <!-- Button row -->
+    <HBox spacing="12"
+          alignment="CENTER"
+          styleClass="button-container">
+        <Button text="Create Workout"
+                onAction="#onCreateWorkout"
+                styleClass="btn-secondary"/>
+        <Button fx:id="startWorkoutBtn"
+                text="Start Workout"
+                styleClass="btn-primary"/>
+    </HBox>
+
+</VBox>
+

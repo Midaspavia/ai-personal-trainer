@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox alignment="CENTER"
+      spacing="25"
+      styleClass="exercise-live-root"
+      stylesheets="@exercise_live.css"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ch.zhaw.it.pm3.aipersonaltrainer.controller.ExerciseLiveController">
+
+    <!-- Exercise Name Display -->
+    <Label fx:id="exerciseName"
+           text="SQUATS"
+           styleClass="exercise-title"/>
+
+
+    <!-- Main Status Area (White Card Container) -->
+    <VBox alignment="CENTER"
+          spacing="20"
+          styleClass="status-card">
+
+        <!-- Rep Counter (Large Display) -->
+        <Label fx:id="repCountLabel"
+               text="0/10"
+               styleClass="rep-counter"/>
+
+        <!-- Current Status (e.g., "Ready", "Going down...") -->
+        <Label fx:id="statusLabel"
+               text="Ready"
+               styleClass="status-text"/>
+
+        <!-- User Instructions -->
+        <Label fx:id="instructionsLabel"
+               text="Perform the exercise at your own pace"
+               wrapText="true"
+               styleClass="instructions-text"
+               maxWidth="350"/>
+
+    </VBox>
+
+    <!-- Feedback Area (Evaluation Results) -->
+    <VBox alignment="CENTER"
+          spacing="10"
+          maxWidth="450">
+
+        <Separator/>
+
+        <Label fx:id="feedbackLabel"
+               text=""
+               wrapText="true"
+               styleClass="feedback-text"/>
+    </VBox>
+
+    <!-- Action Buttons -->
+    <HBox spacing="12"
+          alignment="CENTER"
+          styleClass="button-container">
+
+        <!-- Start Button (Primary Action) -->
+        <Button fx:id="startButton"
+                text="▶ START"
+                styleClass="btn-primary"/>
+
+        <!-- Next/Finish Button -->
+        <Button fx:id="nextButton"
+                text="Finish →"
+                styleClass="btn-secondary"/>
+
+        <!-- Back Button -->
+        <Button fx:id="backButton"
+                text="← Back"
+                styleClass="btn-secondary"/>
+    </HBox>
+
+</VBox>

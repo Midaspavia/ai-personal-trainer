@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox spacing="20"
+      alignment="TOP_CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ch.zhaw.it.pm3.aipersonaltrainer.controller.WorkoutCreationController"
+      stylesheets="@workout_creation.css"
+      styleClass="wc-root">
+
+    <!-- Title -->
+    <Label text="Create Workout" styleClass="wc-title"/>
+
+    <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+        <Label text="Workout Title:"/>
+        <TextField fx:id="workoutTitleField" promptText="Enter workout name"/>
+    </VBox>
+
+    <!-- Workout description -->
+    <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+        <Label text="Description:"/>
+        <TextArea fx:id="workoutDescriptionArea"
+                  promptText="Describe the workout"
+                  prefRowCount="3"
+                  wrapText="true"/>
+    </VBox>
+
+    <!-- Exercise selection area -->
+    <HBox spacing="25" alignment="CENTER" styleClass="wc-list-container">
+
+        <!-- Available Exercises -->
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Available Exercises" styleClass="wc-subtitle"/>
+
+            <VBox styleClass="wc-card">
+                <ListView fx:id="availableList"
+                          onMouseClicked="#addExercise"
+                          styleClass="wc-list"/>
+            </VBox>
+        </VBox>
+
+        <!-- Selected Exercises -->
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Selected Exercises" styleClass="wc-subtitle"/>
+
+            <VBox styleClass="wc-card">
+                <ListView fx:id="selectedList"
+                          onMouseClicked="#removeExercise"
+                          styleClass="wc-list"/>
+            </VBox>
+        </VBox>
+
+    </HBox>
+
+    <!-- Buttons -->
+    <HBox spacing="12" alignment="CENTER">
+        <Button fx:id="createButton" text="Create" onAction="#saveWorkout" styleClass="btn-primary"/>
+        <Button text="Cancel" onAction="#cancel" styleClass="btn-secondary"/>
+    </HBox>
+
+</VBox>

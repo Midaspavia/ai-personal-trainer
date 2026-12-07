@@ -1,0 +1,28 @@
+{
+  "exercises": [
+    {
+      "id": 0,
+      "strategies": [
+        "SquatStrategy"
+      ],
+      "name": "squats",
+      "description": "start standing upright and then move towards a cowering position without moving your feet and keeping the torso upright. The goal is about 90 degrees bending at your knee. then go back up."
+    },
+    {
+      "id": 1,
+      "strategies": [
+        "PushUpStrategy"
+      ],
+      "name": "Push-ups",
+      "description": "start with hands and toes on the ground and arms extended. keep the body in one line. Then lower your upper body by bending your arms until your arms are in a 90 degree angle, then go back up."
+    },
+    {
+      "id": 2,
+      "strategies": [
+        "JumpingJackStrategy"
+      ],
+      "name": "Jumping Jacks",
+      "description": "start standing upright with your arms at your sides. then jump to a position with your legs spread wide and your hands touching overhead. then jump back to the starting position."
+    }
+  ]
+}

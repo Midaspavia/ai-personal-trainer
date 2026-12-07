@@ -1,0 +1,28 @@
+{
+  "workouts": [
+    {
+      "id": 0,
+      "exercises": [
+        0
+      ],
+      "name": "Squats",
+      "description": "workout designed to train the legs"
+    },
+    {
+      "id": 1,
+      "exercises": [
+        1
+      ],
+      "name": "Push-ups",
+      "description": "workout designed for Push-ups"
+    },
+    {
+      "id": 2,
+      "exercises": [
+        2
+      ],
+      "name": "Jumping Jacks",
+      "description": "workout designed for Jumping Jacks"
+    }
+  ]
+}

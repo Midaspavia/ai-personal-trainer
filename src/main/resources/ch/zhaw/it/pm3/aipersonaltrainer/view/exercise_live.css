@@ -1,0 +1,114 @@
+
+.exercise-live-root {
+    -fx-padding: 30;
+    -fx-background-color: #f5f5f5;
+}
+
+/* ===== EXERCISE TITLE ===== */
+
+.exercise-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* ===== STATUS CARD (White Container) ===== */
+
+.status-card {
+    -fx-background-color: white;
+    -fx-padding: 35;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+/* ===== REP COUNTER (Large Number Display) ===== */
+
+.rep-counter {
+    -fx-font-size: 60px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4CAF50;
+}
+
+/* ===== STATUS TEXT (Current Exercise State) ===== */
+
+.status-text {
+    -fx-font-size: 24px;
+    -fx-text-fill: #2196F3;
+}
+
+/* ===== INSTRUCTIONS TEXT ===== */
+
+.instructions-text {
+    -fx-font-size: 14px;
+    -fx-text-alignment: center;
+    -fx-text-fill: #666666;
+}
+
+/* ===== FEEDBACK TEXT (Evaluation Results) ===== */
+
+.feedback-text {
+    -fx-text-fill: #333333;
+    -fx-font-size: 15px;
+    -fx-text-alignment: center;
+}
+
+/* Error state for feedback (set programmatically) */
+.feedback-text.error {
+    -fx-text-fill: #f44336;
+}
+
+/* ===== BUTTONS ===== */
+
+.button-container {
+    -fx-spacing: 12;
+}
+
+/* Primary Button (START) */
+.btn-primary {
+    -fx-font-size: 18px;
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-padding: 12 35;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #45a049;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #3d8b40;
+}
+
+.btn-primary:disabled {
+    -fx-background-color: #cccccc;
+    -fx-text-fill: #666666;
+    -fx-cursor: default;
+}
+
+/* Secondary Buttons (NEXT, BACK) */
+.btn-secondary {
+    -fx-font-size: 14px;
+    -fx-padding: 10 18;
+    -fx-background-radius: 6;
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333333;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+.btn-secondary:pressed {
+    -fx-background-color: #c0c0c0;
+}
+
+/* ===== SEPARATOR ===== */
+
+.separator {
+    -fx-background-color: #e0e0e0;
+}
+

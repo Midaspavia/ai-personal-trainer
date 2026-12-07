@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ch.zhaw.it.pm3.aipersonaltrainer.controller.ExerciseSummaryController"
+      alignment="TOP_CENTER"
+      spacing="20"
+      stylesheets="@exercise_summary.css"
+      styleClass="summary-root">
+
+    <!-- Title -->
+    <Label text="Exercise Summary" styleClass="summary-title"/>
+
+    <!-- White card for summary -->
+    <VBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-card">
+        <TextArea fx:id="summaryTextArea"
+                  editable="false"
+                  wrapText="true"
+                  prefRowCount="10"
+                  styleClass="summary-text"/>
+    </VBox>
+
+    <!-- Buttons -->
+    <HBox spacing="10" alignment="CENTER" styleClass="button-container">
+        <Button fx:id="nextBtn" text="Next" styleClass="btn-secondary"/>
+    </HBox>
+
+</VBox>
+

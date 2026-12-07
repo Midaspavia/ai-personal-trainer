@@ -1,0 +1,87 @@
+/* ===== ROOT CONTAINER ===== */
+
+.workout-root {
+    -fx-padding: 30;
+    -fx-background-color: #f5f5f5;
+}
+
+/* ===== TITLE ===== */
+
+.workout-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* ===== LIST CARD ===== */
+
+.workout-card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+/* ===== LISTVIEW ===== */
+
+.workout-list {
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8;
+}
+
+/* ===== BUTTONS ===== */
+
+.button-container {
+    -fx-spacing: 12;
+}
+
+/* Primary Button (Start Workout) */
+.btn-primary {
+    -fx-font-size: 14px;
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-padding: 10 28;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #45a049;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #3d8b40;
+}
+
+/* Secondary Button (Create Workout) */
+.btn-secondary {
+    -fx-font-size: 14px;
+    -fx-padding: 10 22;
+    -fx-background-radius: 6;
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333333;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+.btn-secondary:pressed {
+    -fx-background-color: #c0c0c0;
+}
+
+/* Delete Button (from workout list) */
+.delete-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 18px;
+}
+
+.delete-button:hover {
+    -fx-text-fill: red;
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+}
