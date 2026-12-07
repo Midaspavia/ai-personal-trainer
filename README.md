@@ -8,6 +8,7 @@ Team project at ZHAW (module PM3, Software Engineering). This is a cleaned-up co
 
 ### My contribution (Midas Pavia Dominguez)
 
+- Worked on both the frontend (JavaFX) and the backend (Java)
 - JUnit tests for the exercise strategies, repetition counters, strategy factory, trainer and image processing
 - Javadoc for parts of the model
 
@@ -158,16 +159,6 @@ The project includes comprehensive automated testing with **104 tests** achievin
 Run all tests:
 ```bash
 ./gradlew test
-```
-
-Generate coverage report:
-```bash
-./gradlew test jacocoTestReport
-```
-
-View coverage report:
-```bash
-open build/reports/jacoco/test/html/index.html
 ```
 
 See `TESTING.md` for detailed test specifications and coverage analysis.
@@ -369,7 +360,7 @@ Commits should always start with one of the following keywords:
 - Manually start Python server for debugging:
   ```bash
   source venv/bin/activate  # On Windows: venv\Scripts\activate
-  python src/main/python/PoseDetectionServer.py
+  python python/pose_detection_server.py
   ```
 - Check if port 65432 is available (not blocked by firewall)
 
